@@ -1,0 +1,47 @@
+[extend]
+useDefault = true
+
+[[rules]]
+id = "razorpay-key-id"
+description = "Razorpay live key id"
+regex = '''rzp_live_[A-Za-z0-9]{14,}'''
+tags = ["razorpay", "payment"]
+
+[[rules]]
+id = "razorpay-key-secret-pattern"
+description = "Razorpay key secret pattern"
+regex = '''(?i)razorpay[_-]?key[_-]?secret['"=:\s]{1,5}[A-Za-z0-9]{20,}'''
+tags = ["razorpay", "payment"]
+
+[[rules]]
+id = "msg91-authkey"
+description = "MSG91 AuthKey"
+regex = '''(?i)msg91[_-]?auth[_-]?key['"=:\s]{1,5}[A-Za-z0-9]{20,}'''
+tags = ["msg91", "sms"]
+
+[[rules]]
+id = "resend-key"
+description = "Resend API key"
+regex = '''re_[A-Za-z0-9_]{20,}'''
+tags = ["resend", "email"]
+
+[[rules]]
+id = "pii-encryption-key"
+description = "Direct hex/base64 of 32-byte AES key"
+regex = '''(?i)PII_ENCRYPTION_KEY['"=:\s]{1,5}[A-Za-z0-9+/=]{40,}'''
+tags = ["encryption"]
+
+[allowlist]
+paths = [
+  '''.env\.example$''',
+  '''README\.md''',
+  '''.*\.test\.ts$''',
+  '''docs/.*\.md$''',
+  '''runbooks/.*\.md$''',
+]
+regexes = [
+  '''AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA=''',
+  '''test-.*-secret-.*''',
+  '''dev-.*-secret''',
+  '''rzp_live_[Xx]+''',
+]

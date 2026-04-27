@@ -1,0 +1,41 @@
+version: 2
+updates:
+  - package-ecosystem: "npm"
+    directory: "/web"
+    schedule:
+      interval: "weekly"
+      day: "monday"
+      time: "07:00"
+      timezone: "Asia/Kolkata"
+    open-pull-requests-limit: 5
+    versioning-strategy: "increase"
+    groups:
+      next-stack:
+        patterns: ["next", "react", "react-dom"]
+      radix:
+        patterns: ["@radix-ui/*"]
+      tooling:
+        patterns: ["typescript", "eslint*", "prettier*", "vitest*", "@types/*"]
+      prisma:
+        patterns: ["prisma", "@prisma/*"]
+      trpc:
+        patterns: ["@trpc/*"]
+    ignore:
+      - dependency-name: "next"
+        update-types: ["version-update:semver-major"]
+    labels: ["deps"]
+    reviewers: ["@team/engineering"]
+
+  - package-ecosystem: "github-actions"
+    directory: "/"
+    schedule:
+      interval: "weekly"
+      day: "monday"
+    open-pull-requests-limit: 3
+    labels: ["deps", "ci"]
+
+  - package-ecosystem: "terraform"
+    directory: "/infra"
+    schedule:
+      interval: "monthly"
+    labels: ["deps", "infra"]

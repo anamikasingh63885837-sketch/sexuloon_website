@@ -1,0 +1,28 @@
+# Default
+*                                       @brand/engineering
+
+# Backend / data
+web/prisma/**                           @brand/engineering @brand/dpo
+web/src/server/services/encryption.ts   @brand/engineering @brand/dpo
+web/src/server/services/dsar.ts         @brand/engineering @brand/dpo
+web/src/server/services/audit.ts        @brand/engineering @brand/dpo
+web/src/server/services/consent.ts      @brand/engineering @brand/dpo
+
+# Webhooks (payment + logistics)
+web/src/app/api/webhooks/**             @brand/engineering @brand/payments
+
+# Compliance docs
+PRD.md                                  @brand/product
+BRAND.md                                @brand/brand
+UX_IA.md                                @brand/design
+DESIGN_SYSTEM.md                        @brand/design
+MEDICAL.md                              @brand/medical @brand/legal
+OPS.md                                  @brand/engineering @brand/security
+
+# Runbooks
+runbooks/04-incident-response.md        @brand/security @brand/dpo
+runbooks/05-customer-data-deletion.md   @brand/dpo @brand/legal
+
+# Infra
+infra/**                                @brand/security
+.github/workflows/**                    @brand/security
