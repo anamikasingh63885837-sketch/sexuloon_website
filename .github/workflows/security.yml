@@ -75,7 +75,7 @@ jobs:
             echo "Waiting for preview…"; sleep 30
           done
           echo "Preview never came up"; exit 1
-      - uses: zaproxy/action-baseline@v0.12.0
+      - uses: zaproxy/action-baseline@v0.15.0
         with:
           target: https://pr-${{ github.event.number }}.brand-preview.dev
           rules_file_name: ".github/zap-rules.tsv"
