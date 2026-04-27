@@ -1,0 +1,3 @@
+10015	IGNORE	(third-party CSP includes for Razorpay)
+10027	IGNORE	(meta refresh used in legacy compatibility)
+10096	IGNORE	(timestamp disclosure on /api/healthz is intentional)

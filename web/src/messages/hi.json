@@ -1,0 +1,213 @@
+{
+  "site": {
+    "tabTitle": {
+      "default": "वेलनेस · Sexuloon",
+      "quiz": "हेल्थ असेसमेंट",
+      "search": "खोज · Sexuloon",
+      "checkout": "चेकआउट · Sexuloon"
+    },
+    "skipToContent": "मुख्य सामग्री पर जाएँ"
+  },
+  "nav": {
+    "takeAssessment": "फ़्री असेसमेंट",
+    "shop": "शॉप",
+    "doctors": "डॉक्टर",
+    "learn": "जानें",
+    "search": "खोज",
+    "cart": "कार्ट",
+    "account": "अकाउंट",
+    "home": "होम",
+    "languageEnglish": "English",
+    "languageHindi": "हिंदी"
+  },
+  "trust": {
+    "ayush": "AYUSH लाइसेंस",
+    "tested": "स्वतंत्र जाँच",
+    "plain": "प्लेन डिलीवरी",
+    "cancel": "कभी भी कैंसिल",
+    "doctor": "डॉक्टर-led"
+  },
+  "hero": {
+    "eyebrow": "फ़्री · Anonymous · 4 मिनट",
+    "title": "Khulkar baat. Bina jhijhak. Bina judgment.",
+    "subtitle": "Anonymous assessment, free doctor consult, plain delivery — sab ek jagah, sab Hindi mein.",
+    "primaryCta": "Apna Free Assessment shuru karein",
+    "secondaryCta": "Doctor se baat karein"
+  },
+  "howItWorks": {
+    "title": "कैसे काम करता है",
+    "step1Title": "Assess",
+    "step1Body": "डॉक्टर द्वारा बनाया गया 4 मिनट का anonymous assessment. कोई login, कोई email, कोई judgment नहीं.",
+    "step2Title": "Doctor से बात",
+    "step2Body": "15 मिनट का फ़्री video या voice consult. वे protocol confirm करेंगे — या कहीं और भेज देंगे.",
+    "step3Title": "Discreet डिलीवरी",
+    "step3Body": "Plain brown packaging. Bank statement पर लिखा होगा {descriptor}. कोई logo नहीं."
+  },
+  "featured": {
+    "title": "Indian पुरुषों के लिए डॉक्टर-recommended",
+    "viewAll": "सभी प्रोडक्ट"
+  },
+  "doctors": {
+    "title": "असली डॉक्टर. Verifiable.",
+    "subtitle": "हमारे panel का हर doctor National Medical Commission roll पर है. हर profile पर Reg. number visible.",
+    "cta": "पूरा panel देखें",
+    "languages": "भाषाएँ"
+  },
+  "learn": {
+    "title": "हमारा content",
+    "viewAll": "सभी articles"
+  },
+  "consult": {
+    "title": "फ़्री Doctor Consult",
+    "lead": "15 मिनट. Video या voice. वे protocol confirm करेंगे — या आपको हमारे products skip करने के लिए कह देंगे.",
+    "cta": "Slot चुनें"
+  },
+  "discreet": {
+    "title": "Plain brown packaging.",
+    "body": "कोई logo नहीं. Bill पर कोई brand नहीं. Bank statement: {descriptor}.",
+    "icon": "Plain"
+  },
+  "pdp": {
+    "ayushChip": "AYUSH-licensed Ayurvedic Proprietary Medicine",
+    "panelLine": "हमारे panel के 5 में से 4 doctors mild-to-moderate PE के लिए recommend करते हैं.",
+    "ratingLine": "{rating} · {count} anonymous reviews",
+    "pickPack": "अपना pack चुनें",
+    "addToCart": "Cart में डालें",
+    "talkFirst": "पहले doctor से बात करें (free)",
+    "stickyAdd": "Add to cart",
+    "stickyTalk": "Free consult",
+    "benefitsTitle": "क्या उम्मीद करें",
+    "ingredientsTitle": "Ingredients",
+    "viewCoa": "वर्तमान batch की Certificate of Analysis देखें",
+    "howItWorksTitle": "कैसे काम करता है",
+    "timelineTitle": "हफ़्ता-दर-हफ़्ता",
+    "faqsTitle": "FAQs",
+    "reviewsTitle": "Anonymous reviews",
+    "doctorQuoteTitle": "Doctor की राय",
+    "complianceFooter": "Sthir एक Ayurvedic proprietary medicine है और किसी रोग का diagnose, treat, cure या prevent करने का दावा नहीं करती. उपयोग से पहले qualified medical practitioner से सलाह लें. AYUSH Lic. {license}. Mfd by {mfr}. Net qty: 60 capsules.",
+    "perDay": "{value}/दिन",
+    "save": "{value} बचाएँ"
+  },
+  "quiz": {
+    "title": "हेल्थ असेसमेंट",
+    "exit": "Exit",
+    "step": "Step {current} / {total}",
+    "back": "वापस",
+    "save": "Save progress",
+    "continue": "आगे",
+    "privacyFooter": "Anonymous. कोई login नहीं चाहिए. आपके जवाब केवल आपको और आपके doctor को दिखेंगे.",
+    "intent": {
+      "question": "आज आप यहाँ क्यों आए?",
+      "pe": "Premature ejaculation",
+      "ed": "Erection में दिक़्क़त",
+      "stamina": "कम stamina या libido",
+      "exploring": "बस देख रहा हूँ"
+    },
+    "result": {
+      "title": "आपका Assessment",
+      "interpretation": "आपके जवाब बताते हैं कि यह mild-to-moderate {concern} है, संभवतः psychogenic. ज़्यादातर cases में 8-12 हफ़्ते का protocol — daily Ayurvedic supplement + lifestyle adjustments — असर करता है.",
+      "recommendedProtocol": "Recommended protocol",
+      "talkPrimary": "Doctor से बात करें (free)",
+      "addProtocol": "Protocol को cart में डालें",
+      "savePrompt": "Assessment अपने phone पर save करें",
+      "savePromptBody": "हम एक one-tap resume link भेजेंगे. Skippable, कोई spam नहीं.",
+      "redFlagTitle": "पहले doctor से बात करें",
+      "redFlagBody": "आपके कुछ जवाब बताते हैं कि आपको supplement से पहले doctor से बात करनी चाहिए. Free consult सबसे सही अगला कदम है."
+    }
+  },
+  "cart": {
+    "title": "आपका Cart",
+    "empty": "आपका cart खाली है.",
+    "emptyHelp": "शुरू कहाँ से करें? 4-मिनट का assessment सही product suggest करेगा.",
+    "subtotal": "Subtotal",
+    "shipping": "Shipping",
+    "free": "Free",
+    "total": "Total",
+    "promoLabel": "Promo code?",
+    "promoAdd": "जोड़ें",
+    "checkout": "Checkout पर जाएँ",
+    "remove": "हटाएँ",
+    "qty": "Qty",
+    "discreetTitle": "Plain brown packaging.",
+    "discreetBody": "कोई logo नहीं. Bill पर brand नहीं. Bank statement: {descriptor}."
+  },
+  "checkout": {
+    "title": "Checkout",
+    "secure": "256-bit encryption · DPDP-aligned · Card details save नहीं होतीं",
+    "steps": {
+      "address": "पता",
+      "delivery": "डिलीवरी",
+      "payment": "Payment",
+      "review": "Review"
+    },
+    "address": {
+      "title": "कहाँ ship करें?",
+      "name": "पूरा नाम",
+      "phone": "Phone (10 अंक, +91 के बिना)",
+      "pincode": "PIN code",
+      "addressLine1": "पता",
+      "addressLine2": "Apt / floor (optional)",
+      "city": "शहर",
+      "state": "राज्य",
+      "discreetNote": "Courier label पर sender होगा \"{entity}\". कोई brand नहीं."
+    },
+    "delivery": {
+      "title": "कब?",
+      "weekendNote": "Joint households के लिए Saturday डिलीवरी popular है."
+    },
+    "payment": {
+      "title": "Payment method",
+      "upi": "UPI",
+      "upiHint": "सबसे popular",
+      "card": "Card (Credit / Debit)",
+      "cod": "Cash on Delivery",
+      "codFee": "+ ₹{fee} handling fee",
+      "codSlipNote": "आपकी COD slip पर product details नहीं दिखेंगी.",
+      "paylater": "Pay Later (Simpl / LazyPay)"
+    },
+    "review": {
+      "title": "Review",
+      "subscriptionTitle": "Auto-refill set करें?",
+      "subscriptionBody": "हर 30 दिन में refill, कभी भी cancel, 48-घंटे pre-charge alert.",
+      "subscriptionDefault": "Default OFF",
+      "compliance": "Ayurvedic proprietary medicine — disclaimer देखें.",
+      "consent": "Order place करके आप Telemedicine consent और Privacy notice से सहमत हैं.",
+      "place": "Order Place करें"
+    },
+    "bankPreview": "आपके bank statement पर यह दिखेगा: {descriptor}"
+  },
+  "consent": {
+    "title": "हम cookies और analytics use करते हैं — आपकी choice है.",
+    "body": "साइट को बेहतर बनाने के लिए first-party analytics use करते हैं. आपका sexual-health data कभी analytics या advertising के लिए नहीं use होता.",
+    "manage": "Preferences manage करें",
+    "accept": "Accept",
+    "reject": "Reject non-essential",
+    "preferencesTitle": "Privacy preferences",
+    "essential": "Essential (हमेशा on)",
+    "analytics": "Analytics",
+    "marketing": "Marketing",
+    "save": "Preferences save करें"
+  },
+  "footer": {
+    "shop": "Shop",
+    "learn": "Learn",
+    "help": "मदद",
+    "company": "Company",
+    "legal": "Legal",
+    "grievance": "Grievance Officer: {name} · {email} · {phone}",
+    "dpo": "Data Protection Officer: {email}",
+    "ayush": "AYUSH Lic. {license} · निर्माता {mfr}",
+    "disclaimer": "Educational purposes; medical advice का substitute नहीं.",
+    "language": "भाषा",
+    "copyright": "© {year} {entity}. All rights reserved."
+  },
+  "errors": {
+    "badEmail": "यह email सही नहीं लग रहा.",
+    "badPhone": "10 अंकों का Indian number चाहिए — +91 के बिना.",
+    "pincodeUnservicable": "हम {pincode} पर अभी डिलीवर नहीं करते — जल्द शुरू होगा.",
+    "outOfStock": "लगभग 5 दिन के लिए out of stock. वापस आने पर notify करें.",
+    "session": "Safety के लिए logout कर दिया है.",
+    "networkRetry": "Connection slow है. Network वापस आने पर retry करें.",
+    "server500": "हमारी तरफ कुछ ख़राब हुआ. आपकी ग़लती नहीं."
+  }
+}

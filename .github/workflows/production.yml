@@ -1,0 +1,119 @@
+name: Production Deploy
+
+on:
+  push:
+    tags: ["v*"]
+
+concurrency:
+  group: production-deploy
+  cancel-in-progress: false
+
+permissions:
+  contents: read
+  deployments: write
+
+jobs:
+  guard:
+    name: Pre-deploy guard
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Verify tag is on main
+        run: |
+          git fetch origin main
+          if ! git merge-base --is-ancestor "${GITHUB_SHA}" origin/main; then
+            echo "Tag must be on main"; exit 1
+          fi
+      - name: Time-of-day guard
+        run: |
+          HOUR=$(TZ=Asia/Kolkata date +%H)
+          DOW=$(TZ=Asia/Kolkata date +%u)
+          if [ "$HOUR" -ge 18 ] || [ "$HOUR" -lt 9 ]; then
+            echo "::warning::Out-of-hours deploy. Confirm with #engineering."
+          fi
+          if [ "$DOW" = "5" ] && [ "$HOUR" -ge 14 ]; then
+            echo "Friday >14:00 IST is hotfix-only. Aborting." ; exit 1
+          fi
+
+  deploy:
+    name: Deploy
+    runs-on: ubuntu-latest
+    needs: [guard]
+    environment:
+      name: production
+      url: https://brand.in
+    defaults:
+      run:
+        working-directory: web
+    env:
+      VERCEL_ORG_ID: ${{ secrets.VERCEL_ORG_ID }}
+      VERCEL_PROJECT_ID: ${{ secrets.VERCEL_PROJECT_ID }}
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: "20"
+          cache: "npm"
+          cache-dependency-path: web/package-lock.json
+      - run: npm ci
+      - run: npx prisma generate
+
+      - name: Run production migrations under advisory lock
+        env:
+          DATABASE_URL: ${{ secrets.PROD_DATABASE_URL }}
+          DIRECT_URL: ${{ secrets.PROD_DIRECT_URL }}
+        run: bash ../scripts/migrate-deploy.sh
+
+      - name: Build and deploy to Vercel (production)
+        id: vercel
+        run: |
+          npm i -g vercel@latest
+          vercel pull --yes --environment=production --token=${{ secrets.VERCEL_TOKEN }}
+          vercel build --prod --token=${{ secrets.VERCEL_TOKEN }}
+          URL=$(vercel deploy --prebuilt --prod --token=${{ secrets.VERCEL_TOKEN }})
+          echo "url=$URL" >> $GITHUB_OUTPUT
+
+      - name: Health check (60s)
+        id: healthz
+        run: |
+          OK=0
+          for i in 1 2 3 4 5 6 7 8 9 10 11 12; do
+            STATUS=$(curl -s -o /dev/null -w "%{http_code}" https://brand.in/api/healthz || echo "000")
+            P50=$(curl -o /dev/null -s -w "%{time_total}\n" https://brand.in/)
+            echo "Try $i: status=$STATUS p50=${P50}s"
+            if [ "$STATUS" = "200" ] && (( $(echo "$P50 < 2" | bc -l) )); then
+              OK=$((OK+1))
+              if [ "$OK" -ge 6 ]; then exit 0; fi
+            else
+              OK=0
+            fi
+            sleep 5
+          done
+          echo "Health-check failed; rolling back."; exit 1
+
+      - name: Auto-rollback on failure
+        if: failure() && steps.vercel.outputs.url != ''
+        run: |
+          echo "Rolling back…"
+          npm i -g vercel@latest
+          vercel rollback --token=${{ secrets.VERCEL_TOKEN }} --yes
+
+      - name: Sentry release
+        if: success()
+        uses: getsentry/action-release@v1
+        env:
+          SENTRY_AUTH_TOKEN: ${{ secrets.SENTRY_AUTH_TOKEN }}
+          SENTRY_ORG: ${{ secrets.SENTRY_ORG }}
+          SENTRY_PROJECT: brand-web
+        with:
+          environment: production
+          version: ${{ github.ref_name }}
+
+      - name: Notify Slack
+        if: always()
+        uses: slackapi/slack-github-action@v1
+        with:
+          payload: |
+            { "text": "Production deploy ${{ github.ref_name }} · ${{ job.status }} · ${{ steps.vercel.outputs.url }}" }
+        env:
+          SLACK_WEBHOOK_URL: ${{ secrets.SLACK_DEPLOYS_WEBHOOK }}

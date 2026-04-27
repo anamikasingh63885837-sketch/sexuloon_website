@@ -1,0 +1,213 @@
+{
+  "site": {
+    "tabTitle": {
+      "default": "Wellness · Sexuloon",
+      "quiz": "Health Assessment",
+      "search": "Search · Sexuloon",
+      "checkout": "Checkout · Sexuloon"
+    },
+    "skipToContent": "Skip to content"
+  },
+  "nav": {
+    "takeAssessment": "Take Assessment",
+    "shop": "Shop",
+    "doctors": "Doctors",
+    "learn": "Learn",
+    "search": "Search",
+    "cart": "Cart",
+    "account": "Account",
+    "home": "Home",
+    "languageEnglish": "English",
+    "languageHindi": "हिंदी"
+  },
+  "trust": {
+    "ayush": "AYUSH licensed",
+    "tested": "3rd-party tested",
+    "plain": "Plain packaging",
+    "cancel": "Cancel anytime",
+    "doctor": "Doctor-led"
+  },
+  "hero": {
+    "eyebrow": "Free · Anonymous · 4 minutes",
+    "title": "Real doctors. Real Ayurveda. Real privacy.",
+    "subtitle": "Diagnostic-first. Doctor-led. Discreetly delivered. The way sexual wellness should have been all along.",
+    "primaryCta": "Take Free Assessment",
+    "secondaryCta": "Talk to a Doctor"
+  },
+  "howItWorks": {
+    "title": "How it works",
+    "step1Title": "Assess",
+    "step1Body": "Doctor-built, 4-minute, anonymous assessment. No login, no email, no judgment.",
+    "step2Title": "Talk to a doctor",
+    "step2Body": "Free 15-minute video or voice consult. They'll confirm the protocol — or send you somewhere better.",
+    "step3Title": "Discreet delivery",
+    "step3Body": "Plain brown packaging. Bank statement reads {descriptor}. No logo, no surprise."
+  },
+  "featured": {
+    "title": "Doctor-recommended for Indian men",
+    "viewAll": "See all products"
+  },
+  "doctors": {
+    "title": "Real doctors. Verifiable.",
+    "subtitle": "Every doctor on our panel is on the National Medical Commission roll. Reg. number visible on every profile.",
+    "cta": "See full panel",
+    "languages": "Languages"
+  },
+  "learn": {
+    "title": "What we publish",
+    "viewAll": "All articles"
+  },
+  "consult": {
+    "title": "Free Doctor Consult",
+    "lead": "15 minutes. Video or voice. They'll confirm the protocol — or tell you to skip our products entirely.",
+    "cta": "Pick a slot"
+  },
+  "discreet": {
+    "title": "Plain brown packaging.",
+    "body": "No logo. No brand on the bill. Bank statement: {descriptor}.",
+    "icon": "Plain"
+  },
+  "pdp": {
+    "ayushChip": "AYUSH-licensed Ayurvedic Proprietary Medicine",
+    "panelLine": "Recommended by 4 of 5 doctors on our panel for mild-to-moderate PE.",
+    "ratingLine": "{rating} · {count} anonymous reviews",
+    "pickPack": "Choose your pack",
+    "addToCart": "Add to cart",
+    "talkFirst": "Talk to a doctor first (free)",
+    "stickyAdd": "Add to cart",
+    "stickyTalk": "Free consult",
+    "benefitsTitle": "What to expect",
+    "ingredientsTitle": "Ingredients",
+    "viewCoa": "View current batch Certificate of Analysis",
+    "howItWorksTitle": "How it works",
+    "timelineTitle": "Week-by-week",
+    "faqsTitle": "FAQs",
+    "reviewsTitle": "Anonymous reviews",
+    "doctorQuoteTitle": "Doctor's note",
+    "complianceFooter": "Sthir is an Ayurvedic proprietary medicine and is not intended to diagnose, treat, cure, or prevent any disease. Consult a qualified medical practitioner before use, especially if you have an existing medical condition or are on medications. AYUSH Lic. {license}. Mfd by {mfr}. Net qty: 60 capsules.",
+    "perDay": "{value}/day",
+    "save": "Save {value}"
+  },
+  "quiz": {
+    "title": "Health Assessment",
+    "exit": "Exit",
+    "step": "Step {current} of {total}",
+    "back": "Back",
+    "save": "Save progress",
+    "continue": "Continue",
+    "privacyFooter": "Anonymous. No login needed. Your answers are visible only to you and your doctor.",
+    "intent": {
+      "question": "What brings you here today?",
+      "pe": "Premature ejaculation",
+      "ed": "Erectile difficulties",
+      "stamina": "Low stamina or libido",
+      "exploring": "Just exploring"
+    },
+    "result": {
+      "title": "Your assessment",
+      "interpretation": "Your responses suggest mild-to-moderate {concern}, likely psychogenic. Most cases respond to a 8-12 week protocol that combines a daily Ayurvedic supplement with simple lifestyle adjustments.",
+      "recommendedProtocol": "Recommended protocol",
+      "talkPrimary": "Talk to a doctor (free)",
+      "addProtocol": "Add protocol to cart",
+      "savePrompt": "Save this assessment to your phone",
+      "savePromptBody": "We'll text a one-tap resume link. Skippable, no spam.",
+      "redFlagTitle": "Talk to a doctor first",
+      "redFlagBody": "Some of your answers suggest you should speak to a doctor before any supplement. The free consult is the right next step."
+    }
+  },
+  "cart": {
+    "title": "Your cart",
+    "empty": "Your cart is empty.",
+    "emptyHelp": "Want a starting point? A 4-min assessment will recommend something specific.",
+    "subtotal": "Subtotal",
+    "shipping": "Shipping",
+    "free": "Free",
+    "total": "Total",
+    "promoLabel": "Promo code?",
+    "promoAdd": "add",
+    "checkout": "Proceed to checkout",
+    "remove": "Remove",
+    "qty": "Qty",
+    "discreetTitle": "Plain brown packaging.",
+    "discreetBody": "No logo. No brand on the bill. Bank statement: {descriptor}."
+  },
+  "checkout": {
+    "title": "Checkout",
+    "secure": "256-bit encryption · DPDP-aligned · No card details stored",
+    "steps": {
+      "address": "Address",
+      "delivery": "Delivery",
+      "payment": "Payment",
+      "review": "Review"
+    },
+    "address": {
+      "title": "Where should we ship?",
+      "name": "Full name",
+      "phone": "Phone (10 digits, no +91)",
+      "pincode": "PIN code",
+      "addressLine1": "Address",
+      "addressLine2": "Apt / floor (optional)",
+      "city": "City",
+      "state": "State",
+      "discreetNote": "Courier label sender will read \"{entity}\". No mention of brand."
+    },
+    "delivery": {
+      "title": "When?",
+      "weekendNote": "Saturday delivery is popular for joint households."
+    },
+    "payment": {
+      "title": "Pay with",
+      "upi": "UPI",
+      "upiHint": "Most popular",
+      "card": "Card (Credit / Debit)",
+      "cod": "Cash on Delivery",
+      "codFee": "+ ₹{fee} handling fee",
+      "codSlipNote": "Your COD slip won't show product details.",
+      "paylater": "Pay Later (Simpl / LazyPay)"
+    },
+    "review": {
+      "title": "Review",
+      "subscriptionTitle": "Set up auto-refill?",
+      "subscriptionBody": "Refill every 30 days, cancel anytime, 48-hour pre-charge alert.",
+      "subscriptionDefault": "Off by default",
+      "compliance": "Ayurvedic proprietary medicine — see disclaimer.",
+      "consent": "By placing this order you agree to the Telemedicine consent and Privacy notice.",
+      "place": "Place order"
+    },
+    "bankPreview": "This will appear on your bank statement: {descriptor}"
+  },
+  "consent": {
+    "title": "We use cookies and analytics — your choice.",
+    "body": "We use first-party analytics to improve the site. Your sexual-health data is never used for analytics or advertising.",
+    "manage": "Manage preferences",
+    "accept": "Accept",
+    "reject": "Reject non-essential",
+    "preferencesTitle": "Privacy preferences",
+    "essential": "Essential (always on)",
+    "analytics": "Analytics",
+    "marketing": "Marketing",
+    "save": "Save preferences"
+  },
+  "footer": {
+    "shop": "Shop",
+    "learn": "Learn",
+    "help": "Help",
+    "company": "Company",
+    "legal": "Legal",
+    "grievance": "Grievance Officer: {name} · {email} · {phone}",
+    "dpo": "Data Protection Officer: {email}",
+    "ayush": "AYUSH Lic. {license} · Manufactured by {mfr}",
+    "disclaimer": "Educational purposes; not a substitute for medical advice.",
+    "language": "Language",
+    "copyright": "© {year} {entity}. All rights reserved."
+  },
+  "errors": {
+    "badEmail": "That email doesn't look right.",
+    "badPhone": "We need a 10-digit Indian number — without +91.",
+    "pincodeUnservicable": "We don't deliver to {pincode} yet — but we will, soon.",
+    "outOfStock": "Out for ~5 days. Get notified when back.",
+    "session": "We logged you out for safety.",
+    "networkRetry": "Looks like your connection's being shy. Tap retry once your network's back.",
+    "server500": "Something broke on our end. Not your fault."
+  }
+}

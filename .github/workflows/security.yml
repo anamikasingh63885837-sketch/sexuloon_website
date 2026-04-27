@@ -1,0 +1,83 @@
+name: Security
+
+on:
+  pull_request:
+    branches: [main, develop]
+  push:
+    branches: [main, develop]
+  schedule:
+    - cron: "0 2 * * *" # nightly 02:00 UTC (07:30 IST)
+
+permissions:
+  contents: read
+  security-events: write
+  pull-requests: read
+
+jobs:
+  codeql:
+    name: CodeQL (SAST)
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: github/codeql-action/init@v3
+        with:
+          languages: javascript-typescript
+          queries: security-extended
+      - uses: github/codeql-action/analyze@v3
+        with:
+          category: "/language:javascript-typescript"
+
+  gitleaks:
+    name: Gitleaks (secret scan)
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+      - uses: gitleaks/gitleaks-action@v2
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+
+  dependency-review:
+    name: Dependency Review
+    runs-on: ubuntu-latest
+    if: github.event_name == 'pull_request'
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/dependency-review-action@v4
+        with:
+          fail-on-severity: high
+          deny-licenses: GPL-3.0, AGPL-3.0
+
+  snyk:
+    name: Snyk (SCA)
+    runs-on: ubuntu-latest
+    if: ${{ secrets.SNYK_TOKEN != '' }}
+    steps:
+      - uses: actions/checkout@v4
+      - uses: snyk/actions/node@master
+        env:
+          SNYK_TOKEN: ${{ secrets.SNYK_TOKEN }}
+        with:
+          args: --severity-threshold=high --file=web/package.json
+
+  zap-baseline:
+    name: OWASP ZAP baseline (preview URL)
+    runs-on: ubuntu-latest
+    if: github.event_name == 'pull_request' && github.event.pull_request.head.repo.fork == false
+    steps:
+      - name: Wait for preview deployment
+        run: |
+          for i in 1 2 3 4 5 6 7 8 9 10; do
+            if curl -sSf "https://pr-${{ github.event.number }}.brand-preview.dev/healthz" > /dev/null; then
+              echo "Preview ready"; exit 0;
+            fi
+            echo "Waiting for preview…"; sleep 30
+          done
+          echo "Preview never came up"; exit 1
+      - uses: zaproxy/action-baseline@v0.12.0
+        with:
+          target: https://pr-${{ github.event.number }}.brand-preview.dev
+          rules_file_name: ".github/zap-rules.tsv"
+          fail_action: false
+          allow_issue_writing: false
