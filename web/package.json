@@ -49,7 +49,7 @@
     "framer-motion": "^11.11.17",
     "ioredis": "^5.4.1",
     "jose": "^5.9.6",
-    "lucide-react": "^0.460.0",
+    "lucide-react": "^1.11.0",
     "nanoid": "^5.0.8",
     "next": "14.2.18",
     "next-intl": "^3.25.0",
